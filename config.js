@@ -9,34 +9,34 @@ var CONFIG = {
 
   // Photos des modèles : clé "marque-modele" => fichier. Sans entrée, une silhouette est affichée.
   photos: {
-    "dacia-duster": "images/cars/dacia-duster.jpg",
-    "dacia-logan": "images/cars/dacia-logan.jpg",
-    "volkswagen-golf": "images/cars/volkswagen-golf.jpg",
-    "hyundai-ioniq-5": "images/cars/hyundai-ioniq-5.jpg",
-    "hyundai-i10": "images/cars/hyundai-i10.jpg",
-    "renault-megane-etech": "images/cars/renault-megane-etech.jpg",
-    "peugeot-208": "images/cars/peugeot-208.jpg",
-    "peugeot-2008": "images/cars/peugeot-2008.jpg",
-    "toyota-rav4": "images/cars/toyota-rav4.jpg",
-    "renault-captur": "images/cars/renault-captur.jpg",
-    "renault-clio": "images/cars/renault-clio.jpg",
-    "dacia-sandero-stepway": "images/cars/dacia-sandero-stepway.jpg",
-    "volkswagen-tiguan": "images/cars/volkswagen-tiguan.jpg",
-    "hyundai-tucson": "images/cars/hyundai-tucson.jpg",
-    "volkswagen-polo": "images/cars/volkswagen-polo.jpg",
-    "toyota-yaris": "images/cars/toyota-yaris.jpg",
-    "peugeot-3008": "images/cars/peugeot-3008.jpg",
-    "toyota-corolla": "images/cars/toyota-corolla.jpg"
+    "dacia-duster": "dacia-duster.jpg",
+    "dacia-logan": "dacia-logan.jpg",
+    "volkswagen-golf": "volkswagen-golf.jpg",
+    "hyundai-ioniq-5": "hyundai-ioniq-5.jpg",
+    "hyundai-i10": "hyundai-i10.jpg",
+    "renault-megane-etech": "renault-megane-etech.jpg",
+    "peugeot-208": "peugeot-208.jpg",
+    "peugeot-2008": "peugeot-2008.jpg",
+    "toyota-rav4": "toyota-rav4.jpg",
+    "renault-captur": "renault-captur.jpg",
+    "renault-clio": "renault-clio.jpg",
+    "dacia-sandero-stepway": "dacia-sandero-stepway.jpg",
+    "volkswagen-tiguan": "volkswagen-tiguan.jpg",
+    "hyundai-tucson": "hyundai-tucson.jpg",
+    "volkswagen-polo": "volkswagen-polo.jpg",
+    "toyota-yaris": "toyota-yaris.jpg",
+    "peugeot-3008": "peugeot-3008.jpg",
+    "toyota-corolla": "toyota-corolla.jpg"
 },
 
   // Logos des marques : clé "marque" => fichier
   logos: {
-    "dacia": "images/brands/dacia.png",
-    "hyundai": "images/brands/hyundai.png",
-    "peugeot": "images/brands/peugeot.png",
-    "renault": "images/brands/renault.png",
-    "toyota": "images/brands/toyota.png",
-    "volkswagen": "images/brands/volkswagen.png"
+    "dacia": "dacia.png",
+    "hyundai": "hyundai.png",
+    "peugeot": "peugeot.png",
+    "renault": "renault.png",
+    "toyota": "toyota.png",
+    "volkswagen": "volkswagen.png"
 },
 
   // Modèles mis en avant sur l'accueil : [marque, modèle]
