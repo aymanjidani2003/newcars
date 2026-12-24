@@ -2,10 +2,10 @@
    Modifiez ce fichier pour changer les marques, modèles, prix, photos et logos. */
 var CONFIG = {
   // Logo du site (en-tête et accueil)
-  logo: "images/logo-newcars.png",
+  logo: "logo-newcars.png",
 
   // Photo de l'accueil. Laissez "" pour afficher une silhouette.
-  heroPhoto: "images/cars/toyota-rav4.jpg",
+  heroPhoto: "toyota-rav4.jpg",
 
   // Photos des modèles : clé "marque-modele" => fichier. Sans entrée, une silhouette est affichée.
   photos: {
