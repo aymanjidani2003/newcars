@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Newcars</title>
+<meta name="description" content="Site de vente de voitures neuves en français, nommé Newcars, au slogan New cars new vision. Trois pages : un accueil avec les marques et une sélection de modèles, un catalogue où l'on choisit une marque puis un modèle avec prix en dirhams et simulation de crédit, et des fiches techniques filtrables par marque. Style noir et rouge de concessionnaire automobile.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hdr">
+  <div class="in bar">
+    <a class="logo" href="#accueil" aria-label="Newcars, accueil"><span class="logo-crop"><img class="logo-img" alt=""></span></a>
+    <nav class="nav" aria-label="Pages du site">
+      <a href="#accueil" id="nav-home">Accueil</a>
+      <a href="#catalogue" id="nav-catalog">Catalogue</a>
+      <a href="#fiches" id="nav-fiches">Fiches techniques</a>
+    </nav>
+  </div>
+</header>
+
+<main id="v-home">
+  <section class="hero" aria-label="Présentation">
+    <div class="in hero-grid">
+      <div class="hero-copy">
+        <img class="logo-img hero-logo" alt="Newcars, new cars new vision">
+        <h1>Le meilleur endroit pour trouver votre voiture de rêve</h1>
+        <p>Comparez les modèles des grandes marques, consultez leurs fiches techniques et leurs prix en dirhams, puis simulez votre crédit.</p>
+        <div class="btns">
+          <a class="btn primary" href="#catalogue">Voir le catalogue</a>
+          <a class="btn ghost" href="#fiches">Fiches techniques</a>
+        </div>
+        <div class="hero-stats num" id="hero-stats"></div>
+      </div>
+      <div class="hero-art" id="hero-art" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <div class="in page">
+    <section aria-labelledby="h-hbrands">
+      <div class="sec-head"><h2 id="h-hbrands">Nos marques</h2><a href="#catalogue">Tout le catalogue</a></div>
+      <div class="brands" id="home-brands"></div>
+    </section>
+
+    <section aria-labelledby="h-how">
+      <div class="sec-head"><h2 id="h-how">Comment ça marche</h2></div>
+      <ol class="how">
+        <li><b>1</b><h3>Choisissez une marque</h3><p>Six marques, de la citadine économique au SUV hybride ou électrique.</p></li>
+        <li><b>2</b><h3>Comparez les modèles</h3><p>Carrosserie, énergie, puissance et prix de départ pour chaque modèle.</p></li>
+        <li><b>3</b><h3>Consultez la fiche</h3><p>Fiche technique complète, prix en dirhams et simulation de crédit.</p></li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="h-pick">
+      <div class="sec-head"><h2 id="h-pick">Sélection Newcars</h2><a href="#fiches">Toutes les fiches</a></div>
+      <div class="models" id="home-picks"></div>
+    </section>
+  </div>
+</main>
+
+<main id="v-catalog" hidden>
+  <div class="in page">
+    <div class="intro">
+      <h1>Votre voiture neuve, en trois étapes</h1>
+      <p>Choisissez une marque, comparez ses modèles, puis consultez la fiche technique, le prix et une simulation de crédit.</p>
+    </div>
+
+    <ol class="steps" id="steps">
+      <li data-s="1"><b>1</b>Marque</li>
+      <li data-s="2"><b>2</b>Modèle</li>
+      <li data-s="3"><b>3</b>Fiche technique</li>
+    </ol>
+
+    <section id="s-brand" aria-labelledby="h-brand">
+      <div class="sec-head"><h2 id="h-brand">Choisissez une marque</h2><span id="brand-count"></span></div>
+      <div class="brands" id="brands"></div>
+    </section>
+
+    <section id="s-model" aria-labelledby="h-model">
+      <div class="sec-head"><h2 id="h-model">Choisissez un modèle</h2><span id="model-count"></span></div>
+      <div class="models" id="models"></div>
+    </section>
+
+    <section id="s-detail" aria-labelledby="h-detail">
+      <div class="sec-head"><h2 id="h-detail">Fiche technique</h2></div>
+      <div id="detail"></div>
+    </section>
+  </div>
+</main>
+
+<main id="v-fiches" hidden>
+  <div class="in page">
+    <div class="intro">
+      <h1>Fiches techniques</h1>
+      <p>Toutes les caractéristiques de chaque modèle au même endroit. Filtrez par marque, puis ouvrez un modèle dans le catalogue pour simuler votre crédit.</p>
+    </div>
+    <div class="fchips" id="fchips" role="group" aria-label="Filtrer par marque"></div>
+    <div class="sec-head"><h2 id="f-title">Tous les modèles</h2><span id="f-count"></span></div>
+    <div class="fgrid" id="fgrid"></div>
+  </div>
+</main>
+
+<footer class="ftr">
+  <div class="in">
+    <strong>Newcars · New cars new vision</strong>
+    <span>Prix en dirhams marocains (MAD), TTC. Les prix et caractéristiques sont indicatifs et peuvent varier selon la version et les options. Confirmez-les auprès du concessionnaire avant tout achat.</span>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
